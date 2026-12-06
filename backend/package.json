@@ -16,5 +16,10 @@
     "@types/bun": "1.3.14",
     "prisma": "8.0.0-rc.33",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    }
   }
 }
