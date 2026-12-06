@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@prisma/composer": "0.38.0",
-    "@prisma/composer-prisma-cloud": "0.38.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
